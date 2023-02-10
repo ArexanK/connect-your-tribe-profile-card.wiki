@@ -17,3 +17,4 @@
 
 
 # Testen
+https://github.com/ArexanK/connect-your-tribe-profile-card/issues
