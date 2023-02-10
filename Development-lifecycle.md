@@ -1,5 +1,6 @@
 # Analyseren 
 
+<img width="1256" alt="7C1332D0-6B9B-49E0-92A3-F705AA2A5347" src="https://user-images.githubusercontent.com/94745953/218072427-4c959419-3fda-4059-baab-43d4f14525dc.png">
 
 
 # Ontwerpen
