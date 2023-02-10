@@ -37,9 +37,12 @@ app.get('/', function (req, res) { // get= een bezoeker
 
 
 # Integreren
+IK heb website gepubliceerd van Cyclic en link opgeslagen in GitHub pages. 
 <img width="1346" alt="2DDFB726-2437-4A39-8F37-DFDE21A79272" src="https://user-images.githubusercontent.com/94745953/218073460-9efde1d9-939c-46a2-9bf8-527da3b9368d.png">
 
 
 
 # Testen
+
+Met twee medestudenten getest en naar mijn code gekeken. Issues zijn ingeschoten, dit heb ik verwerkt en afgesloten. 
 https://github.com/ArexanK/connect-your-tribe-profile-card/issues
