@@ -35,6 +35,7 @@ app.get('/', function (req, res) { // get= een bezoeker
 
 ![172C23CA-F7E4-435C-BD72-641AE2B6107C](https://user-images.githubusercontent.com/94745953/218070697-027590bb-21d7-42e8-a290-3f8278f34824.jpeg)
 
+![4AB3A0EF-4E95-4EC5-9EA2-5868FB886F99](https://user-images.githubusercontent.com/94745953/220054417-80755c89-6b9e-498a-8da0-6fb2b7d94a65.jpeg)
 
 
 
